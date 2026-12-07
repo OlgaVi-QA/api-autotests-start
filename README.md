@@ -6,7 +6,7 @@
 5. Проверяют статус-код ответа
 6. Проверяют данные созданной операции
 
-****Учебный локальный сервер:**** https://github.com/Nikita-Filonov/qa-automation-engineer-api-start
+****Учебный локальный API-стенд:**** [qa-automation-engineer-api-start](https://github.com/Nikita-Filonov/qa-automation-engineer-api-start)
 
 ****Внутри проекта используются:****  
 1. `Python`
